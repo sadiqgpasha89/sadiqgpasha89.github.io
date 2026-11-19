@@ -4,7 +4,7 @@
  */
 
 // =============================================================================
-// Data Sources: 14 Public GitHub Pages Apps & 11 Published Medium Articles
+// Data Sources: 15 Public GitHub Pages Apps & 11 Published Medium Articles
 // =============================================================================
 
 const APPS_DATA = [
@@ -13,48 +13,60 @@ const APPS_DATA = [
     title: "BrainSiphon",
     category: "blueprints",
     categoryLabel: "AI Blueprints",
-    badge: "500 Blueprints",
+    badge: "500 Blueprints • 10M Scale",
     icon: "fa-solid fa-layer-group",
-    description: "500 zero-noise production AI/ML engineering blueprints: signal vs noise, HLD, LLD, sequence diagrams, and 10M-user capacity models for enterprise architects.",
+    description: "500 zero-noise production AI/ML engineering blueprints across 10 industries: signal vs noise, HLD, LLD, sequence diagrams, 14-role delivery guide, and 10M-user capacity models for enterprise architects.",
     pagesUrl: "https://sadiqgpasha89.github.io/BrainSiphon/",
     repoUrl: "https://github.com/sadiqgpasha89/BrainSiphon",
-    tags: ["500 Blueprints", "System Design", "HLD / LLD", "Architecture", "10M Scale"]
+    tags: ["500 Blueprints", "10 Industries", "HLD / LLD", "Delivery Guide", "10M Scale"]
+  },
+  {
+    id: "interviewgearup",
+    title: "InterviewGearUp",
+    category: "blueprints",
+    categoryLabel: "Career & Interview AI",
+    badge: "900+ Questions & LLM",
+    icon: "fa-solid fa-graduation-cap",
+    description: "Interview preparation platform organized across 4 experience gears (Junior to Lead/Staff) with 900+ deep technical questions across 9 tech roles, drill mode, community board, and automated LLM answer generation via GitHub Actions.",
+    pagesUrl: "https://sadiqgpasha89.github.io/InterviewGearUp/",
+    repoUrl: "https://github.com/sadiqgpasha89/InterviewGearUp",
+    tags: ["900+ Questions", "4 Experience Gears", "LLM Answer Engine", "Gemini & Claude", "Zero Bloat"]
   },
   {
     id: "aws-ai-atlas",
     title: "AWS AI Atlas",
     category: "cloud",
     categoryLabel: "Cloud AI Atlas",
-    badge: "Interactive Atlas",
+    badge: "Interactive Atlas • 69 Services",
     icon: "fa-brands fa-aws",
-    description: "Interactive visual atlas breaking down and categorizing AWS services for building AI/ML and Agentic systems, complete with architectural decision matrices.",
+    description: "Interactive visual atlas covering 69 AWS services across 11 categories for AI/ML and Agentic systems, 6 reference architectures, 14 decision guides, cost calculator, and EM/PE leader toolkit.",
     pagesUrl: "https://sadiqgpasha89.github.io/aws-ai-atlas/",
     repoUrl: "https://github.com/sadiqgpasha89/aws-ai-atlas",
-    tags: ["AWS", "Amazon Bedrock", "SageMaker", "Agentic Decision Matrix", "Cloud Architecture"]
+    tags: ["69 AWS Services", "Amazon Bedrock", "SageMaker", "14 Decision Guides", "EM/PE Toolkit"]
   },
   {
     id: "gcp-ai-atlas",
     title: "GCP AI Atlas",
     category: "cloud",
     categoryLabel: "Cloud AI Atlas",
-    badge: "Interactive Atlas",
+    badge: "Interactive Atlas • 71 Services",
     icon: "fa-brands fa-google",
-    description: "Curated decision atlas bucketing Google Cloud services for AI engineers, enabling rapid architecture selection across training, serving, and orchestration.",
+    description: "Curated decision atlas covering 71 Google Cloud services across 11 categories for AI systems, 6 reference architectures, 14 decision guides, solution shaper, and cost calculator.",
     pagesUrl: "https://sadiqgpasha89.github.io/gcp-ai-atlas/",
     repoUrl: "https://github.com/sadiqgpasha89/gcp-ai-atlas",
-    tags: ["GCP", "Vertex AI", "BigQuery ML", "Gemini", "Decision Matrix"]
+    tags: ["71 GCP Services", "Vertex AI / Agent Platform", "BigQuery ML", "14 Decision Guides", "Decision Matrix"]
   },
   {
     id: "azure-ai-atlas",
     title: "Azure AI Atlas",
     category: "cloud",
     categoryLabel: "Cloud AI Atlas",
-    badge: "Interactive Atlas",
+    badge: "AI Mgmt OS • 59 Services",
     icon: "fa-brands fa-microsoft",
-    description: "Structured catalog and decision framework mapping Microsoft Azure services to enterprise AI patterns, multi-agent frameworks, and vector search.",
+    description: "The AI Engineering Management Operating System: 59 Azure services, 13 reference architectures (Traditional/Agentic/GraphRAG, Multi-Agent), 23 decision guides with EM & PE lenses, and 5 operational playbooks.",
     pagesUrl: "https://sadiqgpasha89.github.io/azure-ai-atlas/",
     repoUrl: "https://github.com/sadiqgpasha89/azure-ai-atlas",
-    tags: ["Azure", "Azure OpenAI", "AI Foundry", "Cosmos DB", "Agentic Frameworks"]
+    tags: ["59 Azure Services", "13 Reference Architectures", "23 Decision Guides", "AI Engineering OS", "EM & PE Lenses"]
   },
   {
     id: "anti-money-laundering",
@@ -551,8 +563,31 @@ scrollTopBtn.addEventListener('click', () => {
 // Initialization
 // =============================================================================
 
+function updateDynamicCounts() {
+  const appCountBadge = document.getElementById('appCountBadge');
+  if (appCountBadge) appCountBadge.textContent = APPS_DATA.length;
+
+  const articleCountBadge = document.getElementById('articleCountBadge');
+  if (articleCountBadge) articleCountBadge.textContent = ARTICLES_DATA.length;
+
+  // Update filter pill counts
+  const categoryCounts = APPS_DATA.reduce((acc, app) => {
+    acc[app.category] = (acc[app.category] || 0) + 1;
+    return acc;
+  }, {});
+
+  const allPillCount = document.querySelector('#appCategoryFilters .pill-btn[data-filter="all"] .count');
+  if (allPillCount) allPillCount.textContent = APPS_DATA.length;
+
+  Object.entries(categoryCounts).forEach(([cat, count]) => {
+    const pillCount = document.querySelector(`#appCategoryFilters .pill-btn[data-filter="${cat}"] .count`);
+    if (pillCount) pillCount.textContent = count;
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  updateDynamicCounts();
   renderApps();
   renderArticles();
 
