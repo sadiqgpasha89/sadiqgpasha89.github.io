@@ -4,7 +4,7 @@
  */
 
 // =============================================================================
-// Data Sources: 15 Public GitHub Pages Apps & 11 Published Medium Articles
+// Data Sources: all public projects (live demos + source-only) & Medium Articles
 // =============================================================================
 
 const APPS_DATA = [
@@ -187,6 +187,54 @@ const APPS_DATA = [
     pagesUrl: "https://sadiqgpasha89.github.io/GeoAI-Agent/",
     repoUrl: "https://github.com/sadiqgpasha89/GeoAI-Agent",
     tags: ["Geospatial AI", "Spatial Analysis", "GIS", "Natural Language Maps"]
+  },
+  {
+    id: "motor-claim-ai",
+    title: "MotorClaim AI",
+    category: "agentic",
+    categoryLabel: "Agentic AI",
+    badge: "12 Agents • India-first",
+    icon: "fa-solid fa-car-burst",
+    description: "Enterprise agentic motor-insurance claims platform for India: first notice of loss, evidence intake, document extraction, coverage checks, fraud review, settlement calculation and audit logging, with human approval gates. Synthetic data prototype.",
+    pagesUrl: "https://sadiqgpasha89.github.io/motor-claim-ai/",
+    repoUrl: "https://github.com/sadiqgpasha89/motor-claim-ai",
+    tags: ["12 AI Agents", "FastAPI", "Next.js 14", "Claims Orchestration", "Human-in-the-Loop"]
+  },
+  {
+    id: "motor-claim-ai-poc",
+    title: "MotorClaim AI — Working POC",
+    category: "agentic",
+    categoryLabel: "Agentic AI",
+    badge: "End-to-End POC",
+    icon: "fa-solid fa-file-shield",
+    description: "Working end-to-end proof of concept covering the full claim lifecycle from loss reporting to settlement and payment, with coverage, damage, fraud and triage agents, role-based approvals and an audit trail. All data is synthetic.",
+    pagesUrl: "https://motor-claim-ai-poc.vercel.app",
+    repoUrl: "https://github.com/sadiqgpasha89/motor-claim-ai-poc",
+    tags: ["FastAPI", "React + TypeScript", "Tailwind", "JWT Auth", "Vercel"]
+  },
+  {
+    id: "convoiq",
+    title: "ConvoIQ v2 — Telecom Transcript Intelligence",
+    category: "agentic",
+    categoryLabel: "Agentic AI",
+    badge: "GCP • Evidence-Grounded",
+    icon: "fa-solid fa-headset",
+    description: "Analyzes telecom call and chat transcripts to surface issues, root causes, churn risk and compliance violations, then recommends credits or escalations. Every claim is tied to evidence and gated by a policy engine with human approval above set limits.",
+    pagesUrl: "",
+    repoUrl: "https://github.com/sadiqgpasha89/Convoiq-telecom-call-chat-transcript-solution",
+    tags: ["Cloud Run", "BigQuery", "Pub/Sub", "Terraform", "Policy Engine"]
+  },
+  {
+    id: "deep-agents-guide-code",
+    title: "Deep Agents Guide — Companion Code",
+    category: "blueprints",
+    categoryLabel: "Code & Guides",
+    badge: "Book Companion",
+    icon: "fa-solid fa-book-open-reader",
+    description: "Companion code for the unofficial guide to LangChain's Deep Agents: snippets organized by part and chapter plus five build-along projects covering deployment, context management, delegation, middleware, ACP, MCP and A2A.",
+    pagesUrl: "",
+    repoUrl: "https://github.com/sadiqgpasha89/deep-agents-guide-code",
+    tags: ["LangChain", "LangGraph", "MCP", "A2A", "ACP", "5 Build-Along Projects"]
   }
 ];
 
@@ -343,13 +391,16 @@ function renderApps() {
     return matchesCategory && matchesSearch;
   });
 
+  const appResults = document.getElementById('appResultsCount');
+  if (appResults) appResults.textContent = `Showing ${filtered.length} of ${APPS_DATA.length} projects`;
+
   if (filtered.length === 0) {
     appsGrid.innerHTML = '';
     noAppsFound.style.display = 'block';
   } else {
     noAppsFound.style.display = 'none';
-    appsGrid.innerHTML = filtered.map(app => `
-      <article class="app-card" data-category="${app.category}">
+    appsGrid.innerHTML = filtered.map((app, idx) => `
+      <article class="app-card" data-category="${app.category}" style="--i:${Math.min(idx, 12)}">
         <div class="app-card-top">
           <div class="app-card-header">
             <div class="app-icon-wrapper">
@@ -357,6 +408,7 @@ function renderApps() {
             </div>
             <span class="app-badge">${app.badge}</span>
           </div>
+          <div class="app-status ${app.pagesUrl ? 'is-live' : 'is-source'}"><span class="status-dot"></span>${app.pagesUrl ? 'Live demo' : 'Source only'}</div>
           <h3 class="app-title">${app.title}</h3>
           <p class="app-desc">${app.description}</p>
         </div>
@@ -366,11 +418,12 @@ function renderApps() {
         </div>
 
         <div class="app-card-actions">
-          <a href="${app.pagesUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          ${app.pagesUrl ? `
+          <a href="${app.pagesUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm" aria-label="Launch ${app.title} (opens in new tab)">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch App
-          </a>
-          <a href="${app.repoUrl}" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" title="View Source on GitHub">
-            <i class="fa-brands fa-github"></i> Code
+          </a>` : ''}
+          <a href="${app.repoUrl}" target="_blank" rel="noopener" class="btn ${app.pagesUrl ? 'btn-secondary' : 'btn-primary'} btn-sm" aria-label="View ${app.title} source on GitHub (opens in new tab)" title="View Source on GitHub">
+            <i class="fa-brands fa-github"></i> ${app.pagesUrl ? 'Code' : 'View Source'}
           </a>
         </div>
       </article>
@@ -451,6 +504,7 @@ appCategoryFilters.addEventListener('click', (e) => {
 
   appCategoryFilters.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
+  appCategoryFilters.querySelectorAll('.pill-btn').forEach(b => b.setAttribute('aria-pressed', b === btn));
 
   currentAppFilter = btn.dataset.filter;
   renderApps();
@@ -532,6 +586,7 @@ themeToggle.addEventListener('click', () => {
 mobileMenuBtn.addEventListener('click', () => {
   navMenu.classList.toggle('open');
   const isOpen = navMenu.classList.contains('open');
+  mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
   mobileMenuBtn.innerHTML = isOpen ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
 });
 
@@ -560,12 +615,49 @@ scrollTopBtn.addEventListener('click', () => {
 });
 
 // =============================================================================
+// UX: active nav link on scroll, "/" to search, reveal on scroll
+// =============================================================================
+
+const sectionIds = ['about', 'github-pages', 'medium-articles', 'skills', 'contact'];
+const navLinks = [...document.querySelectorAll('.nav-link')];
+
+if ('IntersectionObserver' in window) {
+  const navObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach(l => {
+        const on = l.getAttribute('href') === `#${entry.target.id}`;
+        l.classList.toggle('active', on);
+        if (on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
+      });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sectionIds.forEach(id => { const el = document.getElementById(id); if (el) navObserver.observe(el); });
+}
+
+document.addEventListener('keydown', e => {
+  const tag = (document.activeElement && document.activeElement.tagName) || '';
+  if (e.key === '/' && !/INPUT|TEXTAREA/.test(tag)) {
+    e.preventDefault();
+    appSearchInput.focus();
+    appSearchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+    navMenu.classList.remove('open');
+    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    mobileMenuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  }
+});
+
 // Initialization
 // =============================================================================
 
 function updateDynamicCounts() {
   const appCountBadge = document.getElementById('appCountBadge');
   if (appCountBadge) appCountBadge.textContent = APPS_DATA.length;
+
+  document.querySelectorAll('[data-app-count]').forEach(el => { el.textContent = APPS_DATA.length; });
+  document.querySelectorAll('[data-article-count]').forEach(el => { el.textContent = ARTICLES_DATA.length; });
 
   const articleCountBadge = document.getElementById('articleCountBadge');
   if (articleCountBadge) articleCountBadge.textContent = ARTICLES_DATA.length;

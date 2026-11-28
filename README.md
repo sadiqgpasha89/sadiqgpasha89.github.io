@@ -6,11 +6,11 @@ The official personal portfolio and engineering hub for **Sadiq G Pasha** (`sadi
 
 This website serves as a unified showcase for:
 - **Professional Background & About Me**: Lead Data Scientist & AI/ML Systems Engineer with 14+ years of experience in enterprise IT, Agentic AI, and production ML architecture.
-- **15 Public GitHub Pages Deployments**: Direct access and source code links to live interactive AI applications, decision atlases, and system blueprints.
+- **19 Public Projects (live demos + source-only)**: Direct access and source code links to live interactive AI applications, decision atlases, and system blueprints.
 - **Published Medium Articles & Book**: Complete catalog and technical summaries of 11 in-depth articles on Agentic AI, Zero-Trust RAG, Fraud Detection, AutoGen, and the comprehensive handbook *Deep Agents: The Complete Guide to LangChain's Deep Agents*.
 - **Core Competencies & Stack**: Multi-agent swarms (LangGraph, AutoGen, MCP, A2A), Knowledge Graphs (Neo4j, GNN), Cloud AI (AWS, GCP, Azure), and FinTech security guardrails.
 
-## Featured Live GitHub Pages Applications
+## All Projects
 
 | Project | Category | Live URL | GitHub Repository |
 | :--- | :--- | :--- | :--- |
@@ -29,6 +29,10 @@ This website serves as a unified showcase for:
 | **AIVidya Tutor** | Voice & EdTech | [Live Site](https://sadiqgpasha89.github.io/Ai-Vidya-Tutor/) | [sadiqgpasha89/Ai-Vidya-Tutor](https://github.com/sadiqgpasha89/Ai-Vidya-Tutor) |
 | **Ledgerly Personal Finance** | FinTech | [Live Site](https://sadiqgpasha89.github.io/Personal-Finance-Management-App/) | [sadiqgpasha89/Personal-Finance-Management-App](https://github.com/sadiqgpasha89/Personal-Finance-Management-App) |
 | **GeoAI Agent** | Geospatial AI | [Live Site](https://sadiqgpasha89.github.io/GeoAI-Agent/) | [sadiqgpasha89/GeoAI-Agent](https://github.com/sadiqgpasha89/GeoAI-Agent) |
+| **MotorClaim AI** | Agentic AI (Insurance) | [Live Site](https://sadiqgpasha89.github.io/motor-claim-ai/) | [sadiqgpasha89/motor-claim-ai](https://github.com/sadiqgpasha89/motor-claim-ai) |
+| **MotorClaim AI — POC** | Agentic AI (Insurance) | [Live Demo](https://motor-claim-ai-poc.vercel.app) | [sadiqgpasha89/motor-claim-ai-poc](https://github.com/sadiqgpasha89/motor-claim-ai-poc) |
+| **ConvoIQ v2** | Agentic AI (Telecom) | Source only | [sadiqgpasha89/Convoiq-telecom-call-chat-transcript-solution](https://github.com/sadiqgpasha89/Convoiq-telecom-call-chat-transcript-solution) |
+| **Deep Agents Guide Code** | Book companion | Source only | [sadiqgpasha89/deep-agents-guide-code](https://github.com/sadiqgpasha89/deep-agents-guide-code) |
 
 ## Published Medium Articles
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sadiq G Pasha | Lead Data Scientist & AI/ML Systems Engineer</title>
-  <meta name="description" content="Portfolio of Sadiq G Pasha — Lead Data Scientist & AI/ML Engineer with 14+ years experience. Showcasing 15 public GitHub Pages applications, 500 AI blueprints, and in-depth Medium articles on Agentic AI and enterprise ML systems.">
+  <meta name="description" content="Portfolio of Sadiq G Pasha — Lead Data Scientist & AI/ML Engineer with 14+ years experience. Showcasing 19 public projects, 500 AI blueprints, and in-depth Medium articles on Agentic AI and enterprise ML systems.">
   <meta name="keywords" content="Sadiq G Pasha, sadiqgpasha89, AI Engineer, Lead Data Scientist, Agentic AI, Multi-Agent Systems, LangGraph, AutoGen, BrainSiphon, Machine Learning, RAG, FinTech AI">
   <meta name="author" content="Sadiq G Pasha">
 
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sadiqgpasha89.github.io/">
   <meta property="og:title" content="Sadiq G Pasha | Lead Data Scientist & AI/ML Systems Engineer">
-  <meta property="og:description" content="Explore 15 live GitHub Pages web apps, 500 AI/ML blueprints, and deep-dive technical articles on Agentic AI, Zero-Trust RAG, and Cloud AI Atlases.">
+  <meta property="og:description" content="Explore 19 public projects, 500 AI/ML blueprints, and deep-dive technical articles on Agentic AI, Zero-Trust RAG, and Cloud AI Atlases.">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/305396567?v=4">
 
   <!-- Fonts & Icons -->
@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main" class="skip-link">Skip to content</a>
   <!-- Background Glow Effects -->
   <div class="glow-bg glow-primary"></div>
   <div class="glow-bg glow-secondary"></div>
@@ -45,7 +46,7 @@
 
       <nav class="nav-menu" id="navMenu">
         <a href="#about" class="nav-link">About</a>
-        <a href="#github-pages" class="nav-link">Live Apps <span class="nav-badge" id="appCountBadge">15</span></a>
+        <a href="#github-pages" class="nav-link">Projects <span class="nav-badge" id="appCountBadge">19</span></a>
         <a href="#medium-articles" class="nav-link">Articles <span class="nav-badge" id="articleCountBadge">11</span></a>
         <a href="#skills" class="nav-link">Expertise</a>
         <a href="#contact" class="nav-link">Contact</a>
@@ -65,14 +66,14 @@
         <a href="https://linkedin.com/in/sadiqgpasha89" target="_blank" rel="noopener" class="icon-btn" aria-label="LinkedIn Profile" title="LinkedIn Profile">
           <i class="fa-brands fa-linkedin-in"></i>
         </a>
-        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle menu">
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
           <i class="fa-solid fa-bars"></i>
         </button>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <!-- Hero Section -->
     <section class="hero-section" id="hero">
       <div class="hero-container">
@@ -93,7 +94,7 @@
 
         <div class="hero-cta-group">
           <a href="#github-pages" class="btn btn-primary">
-            <i class="fa-solid fa-rocket"></i> Explore Live Apps (15)
+            <i class="fa-solid fa-rocket"></i> Explore All Projects (<span data-app-count>19</span>)
           </a>
           <a href="#medium-articles" class="btn btn-secondary">
             <i class="fa-brands fa-medium"></i> Read Articles (11)
@@ -110,8 +111,8 @@
             <div class="metric-label">Years Enterprise IT</div>
           </div>
           <div class="metric-card">
-            <div class="metric-value">15</div>
-            <div class="metric-label">Live GitHub Pages Apps</div>
+            <div class="metric-value" data-app-count>19</div>
+            <div class="metric-label">Public Projects</div>
           </div>
           <div class="metric-card">
             <div class="metric-value">11+</div>
@@ -210,9 +211,9 @@
       <div class="section-container">
         <div class="section-header">
           <div class="section-eyebrow">Live Interactive Deployments</div>
-          <h2 class="section-title">Public GitHub Pages Web Apps</h2>
+          <h2 class="section-title">All Projects</h2>
           <p class="section-subtitle">
-            Explore 15 live web applications deployed directly from my GitHub repositories. Every app is interactive, fully functional, and open-source.
+            Every project from my GitHub repositories: live interactive demos plus source-only builds. All open-source. Press <kbd>/</kbd> to search.
           </p>
         </div>
 
@@ -220,20 +221,22 @@
         <div class="toolbar">
           <div class="search-box">
             <i class="fa-solid fa-magnifying-glass search-icon"></i>
-            <input type="text" id="appSearchInput" placeholder="Search live apps by name, architecture, or tech stack..." aria-label="Search live apps">
+            <input type="text" id="appSearchInput" placeholder="Search projects by name, architecture, or tech stack..." aria-label="Search projects">
             <button id="appClearSearch" class="clear-btn" aria-label="Clear search" style="display: none;">
               <i class="fa-solid fa-xmark"></i>
             </button>
           </div>
 
-          <div class="filter-pills" id="appCategoryFilters">
-            <button class="pill-btn active" data-filter="all">All Apps (<span class="count">15</span>)</button>
+          <div class="filter-pills" id="appCategoryFilters" role="group" aria-label="Filter projects by category">
+            <button class="pill-btn active" data-filter="all">All Projects (<span class="count">19</span>)</button>
             <button class="pill-btn" data-filter="cloud">Cloud AI Atlases (<span class="count">3</span>)</button>
             <button class="pill-btn" data-filter="fintech">FinTech & Security (<span class="count">5</span>)</button>
-            <button class="pill-btn" data-filter="agentic">Agentic Systems (<span class="count">3</span>)</button>
-            <button class="pill-btn" data-filter="blueprints">Blueprints & Tools (<span class="count">4</span>)</button>
+            <button class="pill-btn" data-filter="agentic">Agentic Systems (<span class="count">6</span>)</button>
+            <button class="pill-btn" data-filter="blueprints">Blueprints & Tools (<span class="count">5</span>)</button>
           </div>
         </div>
+
+        <p class="results-count" id="appResultsCount" role="status" aria-live="polite"></p>
 
         <!-- Apps Grid -->
         <div class="cards-grid" id="appsGrid">
@@ -453,7 +456,7 @@
         </div>
         <div class="footer-links">
           <a href="#about">About</a>
-          <a href="#github-pages">Live Apps (15)</a>
+          <a href="#github-pages">Projects (<span data-app-count>19</span>)</a>
           <a href="#medium-articles">Medium Articles (11)</a>
           <a href="#skills">Stack & Skills</a>
           <a href="#contact">Contact</a>
