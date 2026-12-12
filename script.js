@@ -424,36 +424,15 @@ function renderApps() {
     noAppsFound.style.display = 'block';
   } else {
     noAppsFound.style.display = 'none';
-    appsGrid.innerHTML = filtered.map((app, idx) => `
-      <article class="app-card" data-category="${app.category}" style="--i:${Math.min(idx, 12)}">
-        <div class="app-card-top">
-          <div class="app-card-header">
-            <div class="app-icon-wrapper">
-              <i class="${app.icon}"></i>
-            </div>
-            <span class="app-badge">${app.badge}</span>
-          </div>
-          <div class="app-status ${app.pagesUrl ? 'is-live' : 'is-source'}"><span class="status-dot"></span>${app.pagesUrl ? 'Live demo' : (app.repoUrl ? 'Source only' : 'Private project')}</div>
-          <h3 class="app-title">${app.title}</h3>
-          <p class="app-desc">${app.description}</p>
-        </div>
-
-        <div class="app-tags">
-          ${app.tags.map(t => `<span class="app-tag">${t}</span>`).join('')}
-        </div>
-
+    appsGrid.innerHTML = filtered.map(app => `
+      <article class="app-card" data-category="${app.category}">
+        <p class="app-meta">${app.categoryLabel}${app.pagesUrl ? ' · Live demo' : ''}</p>
+        <h3 class="app-title">${app.title}</h3>
+        <p class="app-desc">${app.description}</p>
         <div class="app-card-actions">
-          ${app.pagesUrl ? `
-          <a href="${app.pagesUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm" aria-label="Launch ${app.title} (opens in new tab)">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch App
-          </a>` : ''}
-          ${app.privacyUrl ? `
-          <a href="${app.privacyUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm" aria-label="Read ${app.title} privacy policy (opens in new tab)">
-            <i class="fa-solid fa-shield-halved"></i> Privacy Policy
-          </a>` : ''}
-          ${app.repoUrl ? `<a href="${app.repoUrl}" target="_blank" rel="noopener" class="btn ${app.pagesUrl ? 'btn-secondary' : 'btn-primary'} btn-sm" aria-label="View ${app.title} source on GitHub (opens in new tab)" title="View Source on GitHub">
-            <i class="fa-brands fa-github"></i> ${app.pagesUrl ? 'Code' : 'View Source'}
-          </a>` : ''}
+          ${app.pagesUrl ? `<a href="${app.pagesUrl}" target="_blank" rel="noopener" aria-label="Open ${app.title} (new tab)">Open</a>` : ''}
+          ${app.privacyUrl ? `<a href="${app.privacyUrl}" target="_blank" rel="noopener" aria-label="${app.title} privacy policy (new tab)">Privacy policy</a>` : ''}
+          ${app.repoUrl ? `<a href="${app.repoUrl}" target="_blank" rel="noopener" aria-label="${app.title} source on GitHub (new tab)">Source</a>` : ''}
         </div>
       </article>
     `).join('');
@@ -479,29 +458,8 @@ function renderArticles() {
     noArticlesFound.style.display = 'none';
     articlesGrid.innerHTML = filtered.map(art => `
       <article class="article-card" data-category="${art.category}">
-        <div>
-          <div class="article-card-header">
-            <div class="article-date-meta">
-              <i class="fa-regular fa-calendar"></i>
-              <span>${art.date}</span>
-              <span>•</span>
-              <span>${art.readTime}</span>
-            </div>
-            <span class="article-series-badge">${art.series}</span>
-          </div>
-
-          <h3 class="article-title">
-            <a href="${art.url}" target="_blank" rel="noopener">${art.title}</a>
-          </h3>
-
-          <p class="article-summary">${art.summary}</p>
-        </div>
-
-        <div class="article-footer">
-          <a href="${art.url}" target="_blank" rel="noopener" class="read-btn">
-            Read on Medium <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
+        <a class="article-title" href="${art.url}" target="_blank" rel="noopener">${art.title}</a>
+        <span class="article-meta">${art.date} · ${art.readTime}</span>
       </article>
     `).join('');
   }

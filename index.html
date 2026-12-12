@@ -18,7 +18,7 @@
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text x='50%' y='55%' font-size='44' font-family='sans-serif' font-weight='800' fill='white' dominant-baseline='middle' text-anchor='middle'>SP</text></svg>">
@@ -27,23 +27,10 @@
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
-  <!-- Background Glow Effects -->
-  <div class="glow-bg glow-primary"></div>
-  <div class="glow-bg glow-secondary"></div>
 
-  <!-- Navigation Header -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#" class="nav-brand">
-        <div class="brand-avatar">
-          <img src="https://avatars.githubusercontent.com/u/305396567?v=4" alt="Sadiq G Pasha">
-        </div>
-        <div class="brand-text">
-          <span class="brand-name">Sadiq G Pasha</span>
-          <span class="brand-role">Lead AI/ML Engineer</span>
-        </div>
-      </a>
-
+      <a href="#" class="nav-brand">Sadiq G Pasha</a>
       <nav class="nav-menu" id="navMenu">
         <a href="#about" class="nav-link">About</a>
         <a href="#github-pages" class="nav-link">Projects <span class="nav-badge" id="appCountBadge">21</span></a>
@@ -51,21 +38,11 @@
         <a href="#skills" class="nav-link">Expertise</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
-
       <div class="nav-actions">
         <button id="themeToggle" class="icon-btn" aria-label="Toggle dark/light theme" title="Toggle theme">
           <i class="fa-solid fa-moon theme-icon-dark"></i>
           <i class="fa-solid fa-sun theme-icon-light"></i>
         </button>
-        <a href="https://github.com/sadiqgpasha89" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub Profile" title="GitHub Profile">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="https://medium.com/@sadiqgpasha89" target="_blank" rel="noopener" class="icon-btn" aria-label="Medium Profile" title="Medium Profile">
-          <i class="fa-brands fa-medium"></i>
-        </a>
-        <a href="https://linkedin.com/in/sadiqgpasha89" target="_blank" rel="noopener" class="icon-btn" aria-label="LinkedIn Profile" title="LinkedIn Profile">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
         <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -74,407 +51,131 @@
   </header>
 
   <main id="main">
-    <!-- Hero Section -->
     <section class="hero-section" id="hero">
-      <div class="hero-container">
-        <div class="hero-badge">
-          <span class="pulse-dot"></span>
-          <span>Lead Data Scientist & AI/ML Systems Engineer • 14+ Years in IT</span>
-        </div>
-
-        <h1 class="hero-title">
-          Architecting <span class="gradient-text">Agentic AI</span>, Zero-Trust RAG & Enterprise ML Systems
-        </h1>
-
-        <p class="hero-description">
-          Building production-grade multi-agent architectures, cloud decision atlases, and deterministic computational guardrails. 
-          Specialist in <strong>LangGraph</strong>, <strong>AutoGen</strong>, <strong>MCP</strong>, and high-stakes FinTech & Fraud Prevention systems.
-          Governed by one core engineering principle: <span class="quote-highlight">"Let the LLM propose, let deterministic code decide."</span>
-        </p>
-
-        <div class="hero-cta-group">
-          <a href="#github-pages" class="btn btn-primary">
-            <i class="fa-solid fa-rocket"></i> Explore All Projects (<span data-app-count>21</span>)
-          </a>
-          <a href="#medium-articles" class="btn btn-secondary">
-            <i class="fa-brands fa-medium"></i> Read Articles (11)
-          </a>
-          <a href="https://github.com/sadiqgpasha89" target="_blank" rel="noopener" class="btn btn-outline">
-            <i class="fa-brands fa-github"></i> GitHub Profile
-          </a>
-        </div>
-
-        <!-- Metric Stat Cards -->
-        <div class="hero-metrics">
-          <div class="metric-card">
-            <div class="metric-value">14+</div>
-            <div class="metric-label">Years Enterprise IT</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value" data-app-count>21</div>
-            <div class="metric-label">Public Projects</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">11+</div>
-            <div class="metric-label">Deep-Dive Articles</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-value">500+</div>
-            <div class="metric-label">AI/ML System Blueprints</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about-section" id="about">
       <div class="section-container">
-        <div class="section-header">
-          <div class="section-eyebrow">Professional Profile</div>
-          <h2 class="section-title">About Sadiq G Pasha</h2>
-          <p class="section-subtitle">Bridging frontier generative intelligence with deterministic, verifiable enterprise systems</p>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-bio-card">
-            <div class="bio-avatar-wrapper">
-              <img src="https://avatars.githubusercontent.com/u/305396567?v=4" alt="Sadiq G Pasha Portrait" class="bio-avatar">
-              <div class="bio-status-pill">
-                <span class="status-indicator"></span> Available for Advisory & Leadership
-              </div>
-            </div>
-
-            <div class="bio-content">
-              <h3>Lead Data Scientist & AI Systems Architect</h3>
-              <p>
-                With over <strong>14+ years of hands-on experience</strong> in enterprise IT, data science, and machine learning infrastructure, I design and operationalize resilient AI solutions for mission-critical business challenges.
-              </p>
-              <p>
-                My work centers on <strong>Agentic AI</strong> — building autonomous multi-agent swarms (using LangGraph, AutoGen, Model Context Protocol, and Agent-to-Agent protocols) that solve complex reasoning workflows while eliminating hallucinations through strict computational guardrails and verifiable evidence chains.
-              </p>
-              <p>
-                From authoring <strong>500 production AI blueprints</strong> in <em>BrainSiphon</em> and the companion guide <em>Deep Agents</em> to architecting <em>Cloud AI Atlases</em> (AWS, Azure, GCP) and <em>InterviewGearUp</em>, I help engineering teams move from prototype AI demos to resilient, auditable systems operating at scale.
-              </p>
-
-              <div class="bio-details-list">
-                <div class="bio-detail-item">
-                  <i class="fa-solid fa-location-dot"></i>
-                  <span>Global / Remote Cloud Infrastructure</span>
-                </div>
-                <div class="bio-detail-item">
-                  <i class="fa-solid fa-envelope"></i>
-                  <a href="mailto:sadiqgpasha89@gmail.com">sadiqgpasha89@gmail.com</a>
-                </div>
-                <div class="bio-detail-item">
-                  <i class="fa-brands fa-linkedin"></i>
-                  <a href="https://linkedin.com/in/sadiqgpasha89" target="_blank" rel="noopener">linkedin.com/in/sadiqgpasha89</a>
-                </div>
-                <div class="bio-detail-item">
-                  <i class="fa-brands fa-github"></i>
-                  <a href="https://github.com/sadiqgpasha89" target="_blank" rel="noopener">github.com/sadiqgpasha89</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="about-pillars">
-            <div class="pillar-card">
-              <div class="pillar-icon"><i class="fa-solid fa-network-wired"></i></div>
-              <h4>Agentic & Multi-Agent Swarms</h4>
-              <p>Specializing in stateful agent graphs, hierarchical supervisor delegation, human-in-the-loop controls, and inter-agent protocols (MCP & A2A) across high-stakes domains.</p>
-            </div>
-
-            <div class="pillar-card">
-              <div class="pillar-icon"><i class="fa-solid fa-shield-halved"></i></div>
-              <h4>Zero-Trust RAG & FinTech Security</h4>
-              <p>Engineering AML detection, procure-to-pay fraud interception, and banking data loss prevention with cryptographic citations and XBRL deterministic audit trails.</p>
-            </div>
-
-            <div class="pillar-card">
-              <div class="pillar-icon"><i class="fa-solid fa-cloud-bolt"></i></div>
-              <h4>Cloud AI Atlases & Blueprints</h4>
-              <p>Author of comprehensive service decision frameworks for AWS, GCP, and Azure AI stacks, pairing high-level architecture with concrete capacity models for 10M+ users.</p>
-            </div>
-
-            <div class="pillar-card">
-              <div class="pillar-icon"><i class="fa-solid fa-microphone-lines"></i></div>
-              <h4>Voice & Multimodal Systems</h4>
-              <p>Pioneering local, private speech-to-speech agents and curriculum-aligned pedagogical tutors (AIVidya) operating across 20 languages with synchronized live transcripts.</p>
-            </div>
-          </div>
+        <p class="eyebrow">Lead Data Scientist &amp; AI/ML Systems Engineer</p>
+        <h1 class="hero-title">Agentic AI and enterprise ML systems that hold up in production.</h1>
+        <p class="hero-description">
+          14+ years building multi-agent architectures, cloud AI decision atlases and fraud-prevention systems.
+          My rule: let the LLM propose, let deterministic code decide.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#github-pages" class="btn btn-primary">View projects</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
         </div>
       </div>
     </section>
 
-    <!-- Public GitHub Pages Showcase Section -->
+    <section class="about-section" id="about">
+      <div class="section-container narrow">
+        <h2 class="section-title">About</h2>
+        <p>
+          I design and operate AI systems for high-stakes business problems. My work centers on agentic AI:
+          multi-agent workflows built with LangGraph, AutoGen, MCP and A2A, constrained by computational guardrails
+          and verifiable evidence so they don't hallucinate.
+        </p>
+        <p>
+          That includes 500 production AI blueprints in <em>BrainSiphon</em>, Cloud AI Atlases for AWS, Azure and GCP,
+          and fraud, AML and data-loss-prevention systems for FinTech.
+        </p>
+      </div>
+    </section>
+
     <section class="apps-section" id="github-pages">
       <div class="section-container">
-        <div class="section-header">
-          <div class="section-eyebrow">Live Interactive Deployments</div>
-          <h2 class="section-title">All Projects</h2>
-          <p class="section-subtitle">
-            Every project from my GitHub repositories: live interactive demos plus source-only builds. All open-source. Press <kbd>/</kbd> to search.
-          </p>
-        </div>
+        <h2 class="section-title">Projects</h2>
 
-        <!-- Filter & Search Toolbar -->
         <div class="toolbar">
           <div class="search-box">
-            <i class="fa-solid fa-magnifying-glass search-icon"></i>
-            <input type="text" id="appSearchInput" placeholder="Search projects by name, architecture, or tech stack..." aria-label="Search projects">
+            <input type="text" id="appSearchInput" placeholder="Search projects" aria-label="Search projects">
             <button id="appClearSearch" class="clear-btn" aria-label="Clear search" style="display: none;">
               <i class="fa-solid fa-xmark"></i>
             </button>
           </div>
-
           <div class="filter-pills" id="appCategoryFilters" role="group" aria-label="Filter projects by category">
-            <button class="pill-btn active" data-filter="all">All Projects (<span class="count">21</span>)</button>
-            <button class="pill-btn" data-filter="cloud">Cloud AI Atlases (<span class="count">3</span>)</button>
-            <button class="pill-btn" data-filter="fintech">FinTech & Security (<span class="count">5</span>)</button>
-            <button class="pill-btn" data-filter="agentic">Agentic Systems (<span class="count">7</span>)</button>
-            <button class="pill-btn" data-filter="blueprints">Blueprints & Tools (<span class="count">6</span>)</button>
+            <button class="pill-btn active" data-filter="all">All (<span class="count">21</span>)</button>
+            <button class="pill-btn" data-filter="cloud">Cloud (<span class="count">3</span>)</button>
+            <button class="pill-btn" data-filter="fintech">FinTech (<span class="count">5</span>)</button>
+            <button class="pill-btn" data-filter="agentic">Agentic (<span class="count">7</span>)</button>
+            <button class="pill-btn" data-filter="blueprints">Other (<span class="count">6</span>)</button>
           </div>
         </div>
 
         <p class="results-count" id="appResultsCount" role="status" aria-live="polite"></p>
-
-        <!-- Apps Grid -->
-        <div class="cards-grid" id="appsGrid">
-          <!-- Dynamically populated via script.js -->
-        </div>
+        <div class="cards-grid" id="appsGrid"></div>
 
         <div id="noAppsFound" class="empty-state" style="display: none;">
-          <i class="fa-solid fa-filter-circle-xmark"></i>
-          <h3>No applications match your query</h3>
-          <p>Try searching with another keyword or resetting the category filter.</p>
-          <button class="btn btn-outline" id="resetAppFilterBtn">Reset Filters</button>
+          <p>No projects match your search.</p>
+          <button class="btn btn-outline" id="resetAppFilterBtn">Reset filters</button>
         </div>
       </div>
     </section>
 
-    <!-- Medium Articles Section -->
     <section class="articles-section" id="medium-articles">
       <div class="section-container">
-        <div class="section-header">
-          <div class="section-eyebrow">Publications & Deep Dives</div>
-          <h2 class="section-title">Published Medium Articles</h2>
-          <p class="section-subtitle">
-            Technical deep dives into multi-agent systems, fraud interception, deterministic AI, and zero-trust architectures published on Medium.
-          </p>
-        </div>
+        <h2 class="section-title">Articles</h2>
 
-        <!-- Filter & Search Toolbar for Articles -->
         <div class="toolbar">
           <div class="search-box">
-            <i class="fa-solid fa-magnifying-glass search-icon"></i>
-            <input type="text" id="articleSearchInput" placeholder="Search articles by topic, series, or keywords..." aria-label="Search articles">
+            <input type="text" id="articleSearchInput" placeholder="Search articles" aria-label="Search articles">
             <button id="articleClearSearch" class="clear-btn" aria-label="Clear search" style="display: none;">
               <i class="fa-solid fa-xmark"></i>
             </button>
           </div>
-
           <div class="filter-pills" id="articleCategoryFilters">
-            <button class="pill-btn active" data-filter="all">All Stories (<span class="count">11</span>)</button>
-            <button class="pill-btn" data-filter="fraud">P2P Fraud Series (<span class="count">3</span>)</button>
-            <button class="pill-btn" data-filter="agents">Agentic & AutoGen (<span class="count">3</span>)</button>
-            <button class="pill-btn" data-filter="security">FinTech & Security (<span class="count">3</span>)</button>
-            <button class="pill-btn" data-filter="voice">Voice & EdTech (<span class="count">2</span>)</button>
+            <button class="pill-btn active" data-filter="all">All (<span class="count">11</span>)</button>
+            <button class="pill-btn" data-filter="fraud">Fraud (<span class="count">3</span>)</button>
+            <button class="pill-btn" data-filter="agents">Agents (<span class="count">3</span>)</button>
+            <button class="pill-btn" data-filter="security">Security (<span class="count">3</span>)</button>
+            <button class="pill-btn" data-filter="voice">Voice (<span class="count">2</span>)</button>
           </div>
         </div>
 
-        <!-- Articles Grid -->
-        <div class="articles-grid" id="articlesGrid">
-          <!-- Dynamically populated via script.js -->
-        </div>
+        <div class="articles-grid" id="articlesGrid"></div>
 
         <div id="noArticlesFound" class="empty-state" style="display: none;">
-          <i class="fa-solid fa-file-circle-xmark"></i>
-          <h3>No articles match your query</h3>
-          <p>Try searching with another keyword or resetting the category filter.</p>
-          <button class="btn btn-outline" id="resetArticleFilterBtn">Reset Filters</button>
+          <p>No articles match your search.</p>
+          <button class="btn btn-outline" id="resetArticleFilterBtn">Reset filters</button>
         </div>
 
-        <div class="medium-profile-banner">
-          <div class="banner-content">
-            <i class="fa-brands fa-medium banner-icon"></i>
-            <div>
-              <h3>Follow Sadiq G Pasha on Medium</h3>
-              <p>Read new weekly articles on cutting-edge Agentic AI patterns, multi-agent frameworks, and enterprise system designs.</p>
-            </div>
-          </div>
-          <a href="https://medium.com/@sadiqgpasha89" target="_blank" rel="noopener" class="btn btn-primary">
-            Visit Medium Profile <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        </div>
+        <p class="more-link"><a href="https://medium.com/@sadiqgpasha89" target="_blank" rel="noopener">All articles on Medium &rarr;</a></p>
       </div>
     </section>
 
-    <!-- Technical Skills & Architecture Competencies -->
     <section class="skills-section" id="skills">
       <div class="section-container">
-        <div class="section-header">
-          <div class="section-eyebrow">Technical Mastery</div>
-          <h2 class="section-title">Core Competencies & Stack</h2>
-          <p class="section-subtitle">Deep expertise across modern AI engineering, enterprise frameworks, and distributed cloud computing</p>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-group-card">
-            <div class="skill-group-header">
-              <i class="fa-solid fa-brain"></i>
-              <h3>Agentic Frameworks & Swarms</h3>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag">LangGraph</span>
-              <span class="skill-tag">Microsoft AutoGen</span>
-              <span class="skill-tag">CrewAI</span>
-              <span class="skill-tag">Model Context Protocol (MCP)</span>
-              <span class="skill-tag">Agent-to-Agent (A2A)</span>
-              <span class="skill-tag">Hierarchical Swarms</span>
-              <span class="skill-tag">Stateful State Machines</span>
-              <span class="skill-tag">Human-in-the-Loop</span>
-            </div>
-          </div>
-
-          <div class="skill-group-card">
-            <div class="skill-group-header">
-              <i class="fa-solid fa-magnifying-glass-chart"></i>
-              <h3>RAG & Knowledge Graphs</h3>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag">Zero-Trust RAG</span>
-              <span class="skill-tag">Graph Neural Networks (GNN)</span>
-              <span class="skill-tag">Neo4j</span>
-              <span class="skill-tag">Hybrid Search (Dense + Sparse)</span>
-              <span class="skill-tag">Qdrant / Milvus / Pinecone</span>
-              <span class="skill-tag">Cross-Encoder Re-ranking</span>
-              <span class="skill-tag">Citation Grounding</span>
-              <span class="skill-tag">Semantic Caching</span>
-            </div>
-          </div>
-
-          <div class="skill-group-card">
-            <div class="skill-group-header">
-              <i class="fa-solid fa-cloud"></i>
-              <h3>Cloud AI & Infrastructure</h3>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag">AWS (Bedrock, SageMaker)</span>
-              <span class="skill-tag">GCP (Vertex AI, BigQuery ML)</span>
-              <span class="skill-tag">Azure (OpenAI, AI Foundry)</span>
-              <span class="skill-tag">FastAPI / Python 3.12</span>
-              <span class="skill-tag">Docker / Kubernetes</span>
-              <span class="skill-tag">Hybrid Cloud (OpenStack)</span>
-              <span class="skill-tag">Microservice Architecture</span>
-              <span class="skill-tag">CI/CD & GitHub Actions</span>
-            </div>
-          </div>
-
-          <div class="skill-group-card">
-            <div class="skill-group-header">
-              <i class="fa-solid fa-shield-virus"></i>
-              <h3>FinTech, Fraud & Governance</h3>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag">Anti-Money Laundering (AML)</span>
-              <span class="skill-tag">Procure-to-Pay Fraud</span>
-              <span class="skill-tag">Data Exfiltration & DLP</span>
-              <span class="skill-tag">XBRL / SEC Financial Audits</span>
-              <span class="skill-tag">Deterministic Guardrails</span>
-              <span class="skill-tag">OWASP Top 10 for LLMs</span>
-              <span class="skill-tag">LangSmith / Phoenix Tracing</span>
-              <span class="skill-tag">Audit Trail Compliance</span>
-            </div>
-          </div>
-        </div>
+        <h2 class="section-title">Expertise</h2>
+        <dl class="skills-list">
+          <div><dt>Agents</dt><dd>LangGraph, AutoGen, CrewAI, MCP, A2A, human-in-the-loop</dd></div>
+          <div><dt>RAG &amp; graphs</dt><dd>Zero-trust RAG, hybrid search, re-ranking, Neo4j, graph neural networks</dd></div>
+          <div><dt>Cloud</dt><dd>AWS Bedrock and SageMaker, GCP Vertex AI, Azure AI Foundry, FastAPI, Docker, Kubernetes</dd></div>
+          <div><dt>FinTech &amp; governance</dt><dd>AML, procure-to-pay fraud, DLP, XBRL audits, OWASP Top 10 for LLMs</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Contact & Connect Section -->
     <section class="contact-section" id="contact">
-      <div class="section-container">
-        <div class="contact-card">
-          <div class="contact-text">
-            <h2>Let's Build Resilient AI Together</h2>
-            <p>
-              Whether you are designing enterprise multi-agent workflows, evaluating cloud AI architectures, or needing advisory on fraud prevention and zero-trust RAG systems, I'd love to connect.
-            </p>
-            <div class="contact-methods">
-              <a href="mailto:sadiqgpasha89@gmail.com" class="contact-item">
-                <i class="fa-solid fa-envelope"></i>
-                <div>
-                  <span class="contact-label">Email Direct</span>
-                  <span class="contact-val">sadiqgpasha89@gmail.com</span>
-                </div>
-              </a>
-              <a href="https://linkedin.com/in/sadiqgpasha89" target="_blank" rel="noopener" class="contact-item">
-                <i class="fa-brands fa-linkedin"></i>
-                <div>
-                  <span class="contact-label">LinkedIn</span>
-                  <span class="contact-val">linkedin.com/in/sadiqgpasha89</span>
-                </div>
-              </a>
-              <a href="https://github.com/sadiqgpasha89" target="_blank" rel="noopener" class="contact-item">
-                <i class="fa-brands fa-github"></i>
-                <div>
-                  <span class="contact-label">GitHub</span>
-                  <span class="contact-val">github.com/sadiqgpasha89</span>
-                </div>
-              </a>
-              <a href="https://medium.com/@sadiqgpasha89" target="_blank" rel="noopener" class="contact-item">
-                <i class="fa-brands fa-medium"></i>
-                <div>
-                  <span class="contact-label">Medium</span>
-                  <span class="contact-val">medium.com/@sadiqgpasha89</span>
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <div class="contact-action-box">
-            <div class="action-box-inner">
-              <i class="fa-solid fa-paper-plane action-icon"></i>
-              <h3>Start a Conversation</h3>
-              <p>Direct inquiries for consulting, technical architecture advisory, or speaking engagements.</p>
-              <a href="mailto:sadiqgpasha89@gmail.com?subject=Inquiry%20via%20Portfolio%20Website" class="btn btn-primary btn-block">
-                Send Email Now <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
+      <div class="section-container narrow">
+        <h2 class="section-title">Contact</h2>
+        <p>For consulting, architecture advisory or speaking, email me.</p>
+        <p class="contact-links">
+          <a class="btn btn-primary" href="mailto:sadiqgpasha89@gmail.com">sadiqgpasha89@gmail.com</a>
+        </p>
+        <p class="contact-links">
+          <a href="https://linkedin.com/in/sadiqgpasha89" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/sadiqgpasha89" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://medium.com/@sadiqgpasha89" target="_blank" rel="noopener">Medium</a>
+        </p>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <div class="brand-name">Sadiq G Pasha</div>
-          <p>Lead Data Scientist & AI/ML Systems Engineer</p>
-        </div>
-        <div class="footer-links">
-          <a href="#about">About</a>
-          <a href="#github-pages">Projects (<span data-app-count>21</span>)</a>
-          <a href="#medium-articles">Medium Articles (11)</a>
-          <a href="#skills">Stack & Skills</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="currentYear">2026</span> Sadiq G Pasha. Hosted on GitHub Pages at <a href="https://sadiqgpasha89.github.io">sadiqgpasha89.github.io</a>.</p>
-        <div class="footer-socials">
-          <a href="https://github.com/sadiqgpasha89" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://medium.com/@sadiqgpasha89" target="_blank" rel="noopener" title="Medium"><i class="fa-brands fa-medium"></i></a>
-          <a href="https://linkedin.com/in/sadiqgpasha89" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="mailto:sadiqgpasha89@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
-        </div>
-      </div>
+    <div class="section-container">
+      <p>&copy; <span id="currentYear">2026</span> Sadiq G Pasha</p>
     </div>
   </footer>
 
-  <!-- Scroll to Top Button -->
   <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
     <i class="fa-solid fa-arrow-up"></i>
   </button>
