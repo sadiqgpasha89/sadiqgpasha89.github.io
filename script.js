@@ -235,6 +235,31 @@ const APPS_DATA = [
     pagesUrl: "",
     repoUrl: "https://github.com/sadiqgpasha89/deep-agents-guide-code",
     tags: ["LangChain", "LangGraph", "MCP", "A2A", "ACP", "5 Build-Along Projects"]
+  },
+  {
+    id: "kan-growth-engine",
+    title: "KAN Growth Engine",
+    category: "agentic",
+    categoryLabel: "Agentic AI",
+    badge: "POC • Supervised Outreach",
+    icon: "fa-solid fa-bullseye",
+    description: "Evidence-backed B2B account intelligence and supervised email outreach. Working POC with fictional demo data and simulated email, built on a full product, architecture and deployment specification.",
+    pagesUrl: "",
+    repoUrl: "https://github.com/sadiqgpasha89/lead-generation-usecase",
+    tags: ["Next.js", "Agentic Workflows", "Account Intelligence", "Human Approval", "Drizzle"]
+  },
+  {
+    id: "soundsprout",
+    title: "SoundSprout",
+    category: "blueprints",
+    categoryLabel: "Mobile App",
+    badge: "Android • Ages 3-7",
+    icon: "fa-solid fa-seedling",
+    description: "Offline Android phonics and early-learning app for children aged 3 to 7: 50 phonics lessons, letter tracing, read-along stories, Word of the Day and science activities, with no ads and no child accounts.",
+    pagesUrl: "",
+    repoUrl: "",
+    privacyUrl: "https://sadiqgpasha89.github.io/soundsprout-privacy/",
+    tags: ["Android", "Kotlin", "Phonics", "Offline-first", "Privacy by Design"]
   }
 ];
 
@@ -408,7 +433,7 @@ function renderApps() {
             </div>
             <span class="app-badge">${app.badge}</span>
           </div>
-          <div class="app-status ${app.pagesUrl ? 'is-live' : 'is-source'}"><span class="status-dot"></span>${app.pagesUrl ? 'Live demo' : 'Source only'}</div>
+          <div class="app-status ${app.pagesUrl ? 'is-live' : 'is-source'}"><span class="status-dot"></span>${app.pagesUrl ? 'Live demo' : (app.repoUrl ? 'Source only' : 'Private project')}</div>
           <h3 class="app-title">${app.title}</h3>
           <p class="app-desc">${app.description}</p>
         </div>
@@ -422,9 +447,13 @@ function renderApps() {
           <a href="${app.pagesUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm" aria-label="Launch ${app.title} (opens in new tab)">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch App
           </a>` : ''}
-          <a href="${app.repoUrl}" target="_blank" rel="noopener" class="btn ${app.pagesUrl ? 'btn-secondary' : 'btn-primary'} btn-sm" aria-label="View ${app.title} source on GitHub (opens in new tab)" title="View Source on GitHub">
+          ${app.privacyUrl ? `
+          <a href="${app.privacyUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm" aria-label="Read ${app.title} privacy policy (opens in new tab)">
+            <i class="fa-solid fa-shield-halved"></i> Privacy Policy
+          </a>` : ''}
+          ${app.repoUrl ? `<a href="${app.repoUrl}" target="_blank" rel="noopener" class="btn ${app.pagesUrl ? 'btn-secondary' : 'btn-primary'} btn-sm" aria-label="View ${app.title} source on GitHub (opens in new tab)" title="View Source on GitHub">
             <i class="fa-brands fa-github"></i> ${app.pagesUrl ? 'Code' : 'View Source'}
-          </a>
+          </a>` : ''}
         </div>
       </article>
     `).join('');

@@ -6,7 +6,7 @@ The official personal portfolio and engineering hub for **Sadiq G Pasha** (`sadi
 
 This website serves as a unified showcase for:
 - **Professional Background & About Me**: Lead Data Scientist & AI/ML Systems Engineer with 14+ years of experience in enterprise IT, Agentic AI, and production ML architecture.
-- **19 Public Projects (live demos + source-only)**: Direct access and source code links to live interactive AI applications, decision atlases, and system blueprints.
+- **21 Projects (live demos + source-only)**: Direct access and source code links to live interactive AI applications, decision atlases, and system blueprints.
 - **Published Medium Articles & Book**: Complete catalog and technical summaries of 11 in-depth articles on Agentic AI, Zero-Trust RAG, Fraud Detection, AutoGen, and the comprehensive handbook *Deep Agents: The Complete Guide to LangChain's Deep Agents*.
 - **Core Competencies & Stack**: Multi-agent swarms (LangGraph, AutoGen, MCP, A2A), Knowledge Graphs (Neo4j, GNN), Cloud AI (AWS, GCP, Azure), and FinTech security guardrails.
 
