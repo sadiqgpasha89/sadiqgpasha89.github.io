@@ -9,18 +9,6 @@
 
 const APPS_DATA = [
   {
-    id: "brainsiphon",
-    title: "BrainSiphon",
-    category: "blueprints",
-    categoryLabel: "AI Blueprints",
-    badge: "500 Blueprints • 10M Scale",
-    icon: "fa-solid fa-layer-group",
-    description: "500 zero-noise production AI/ML engineering blueprints across 10 industries: signal vs noise, HLD, LLD, sequence diagrams, 14-role delivery guide, and 10M-user capacity models for enterprise architects.",
-    pagesUrl: "https://sadiqgpasha89.github.io/BrainSiphon/",
-    repoUrl: "https://github.com/sadiqgpasha89/BrainSiphon",
-    tags: ["500 Blueprints", "10 Industries", "HLD / LLD", "Delivery Guide", "10M Scale"]
-  },
-  {
     id: "interviewgearup",
     title: "InterviewGearUp",
     category: "blueprints",
