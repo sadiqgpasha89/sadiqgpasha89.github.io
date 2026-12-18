@@ -49,7 +49,6 @@ This website serves as a unified showcase for:
 
 ## Contact & Connect
 
-- **Email**: [sadiqgpasha89@gmail.com](mailto:sadiqgpasha89@gmail.com)
 - **LinkedIn**: [https://linkedin.com/in/sadiqgpasha89](https://linkedin.com/in/sadiqgpasha89)
 - **GitHub**: [https://github.com/sadiqgpasha89](https://github.com/sadiqgpasha89)
 - **Medium**: [https://medium.com/@sadiqgpasha89](https://medium.com/@sadiqgpasha89)
